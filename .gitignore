@@ -21,3 +21,23 @@
 # OS noise
 .DS_Store
 Thumbs.db
+
+# Node / React Native / Web / Backend dependencies & build artifacts
+node_modules/
+**/node_modules/
+**/dist/
+*.tsbuildinfo
+.expo/
+.metro-health-check*
+
+# Secrets & local environment configuration (NEVER commit)
+.env
+**/.env
+!**/.env.example
+**/.env.local
+**/android/local.properties
+**/keystore.properties
+**/*.keystore
+**/android/.gradle/
+**/android/build/
+**/android/app/build/
